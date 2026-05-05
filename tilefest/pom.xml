@@ -61,7 +61,7 @@
         <scope>test</scope>
     </dependency>
  <dependency>
- 	<groupId>com.github.msx80.omicron</groupId>
+ 	<groupId>com.github.msx80.tilefest</groupId>
  	<artifactId>tilefest-runtime</artifactId>
  	<version>${project.version}</version>
  </dependency>
