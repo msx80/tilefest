@@ -7,7 +7,7 @@
 	
   <packaging>pom</packaging>
   <modules>
-    <module>tilefest</module>
     <module>tilefest-runtime</module>
+    <module>tilefest</module>
   </modules>
 </project>
