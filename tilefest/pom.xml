@@ -5,7 +5,7 @@
 	
 	<parent>
 	  <artifactId>tilefest-parent</artifactId>
-	  <groupId>com.github.msx80.omicron</groupId>
+	  <groupId>com.github.msx80.tilefest</groupId>
   	<version>0.0.1</version>
   	<relativePath>../pom.xml</relativePath>
 	</parent>
